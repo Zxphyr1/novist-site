@@ -4,3 +4,36 @@
 
 /* NOVIST supplied logo */
 .brand-logo{width:27px;height:27px;object-fit:contain;mix-blend-mode:screen;filter:drop-shadow(0 0 7px rgba(78,119,255,.4));display:block}
+
+
+
+/* Reel-inspired palette: Navy / Silver Blue / Copper */
+:root{--ink:#F4F0E8;--muted:#AEBBD0;--bg:#0A0F1E;--panel:#111A2C;--line:rgba(143,163,199,.22);--blue:#E8743B;--electric:#8FA3C7;--pink:#E8743B}
+body{background:var(--bg)}
+.site-header{border-bottom-color:rgba(143,163,199,.16)}
+.desktop-nav a,.sign-in,.footer-links a{color:#AEBBD0}
+.desktop-nav a:hover,.sign-in:hover,.footer-links a:hover{color:#F4F0E8}
+.status-dot{background:#E8743B;box-shadow:0 0 14px rgba(232,116,59,.8)}
+.hero h1 em,.section-intro h2 em,.manifesto p em,.cta h2 em{color:#D7DFEC}
+.button-primary{background:linear-gradient(110deg,#E8743B,#B94F25);box-shadow:0 11px 35px rgba(232,116,59,.23)}
+.button-primary:hover{box-shadow:0 16px 42px rgba(232,116,59,.34)}
+.sign-in span,.button span,.text-link span,.cap-arrow{color:#E8743B}
+.meta-line{background:#657895}
+.interface-shell{border-color:rgba(143,163,199,.36);background:linear-gradient(130deg,rgba(23,35,57,.98),rgba(7,12,25,.98));box-shadow:0 30px 90px rgba(0,0,0,.5),0 0 50px rgba(143,163,199,.12)}
+.interface-shell:before{background:linear-gradient(120deg,rgba(143,163,199,.46),transparent 28%,transparent 68%,rgba(232,116,59,.32))}
+.interface-top{border-bottom-color:rgba(143,163,199,.16);color:#8FA3C7}
+.tiny-logo i{background:#8FA3C7}.tiny-logo i:nth-child(2){background:#E8743B}.interface-sidebar{border-right-color:rgba(143,163,199,.16)}
+.interface-sidebar .side-active{border-color:#E8743B;background:rgba(232,116,59,.2);box-shadow:0 0 13px rgba(232,116,59,.45)}
+.prompt-box{border-color:#667D9F;background:rgba(143,163,199,.1);color:#AEBBD0}.spark,.prompt-arrow{color:#E8743B}
+.active-card{border-color:rgba(232,116,59,.62);background:linear-gradient(135deg,rgba(116,59,39,.55),rgba(17,29,49,.75))}
+.card-label span{color:#E3A27E}.mini-bars i{background:#E8743B}.card-foot{color:#D99A77}
+.activity{border-top-color:rgba(143,163,199,.17)}.activity-head span:last-child{color:#D59A78}
+.map-lines span{background:#657895}.map-node{border-color:#E8743B;background:#B94F25;box-shadow:0 0 8px rgba(232,116,59,.8)}
+.orb-one{background:radial-gradient(circle at 35% 33%,rgba(143,163,199,.23),transparent 60%);box-shadow:inset -20px -30px 50px rgba(89,112,151,.14)}.orb-two{background:radial-gradient(circle,rgba(232,116,59,.16),transparent 64%)}
+.orbit{border-color:rgba(143,163,199,.2)}.orbit-b{border-color:rgba(232,116,59,.18)}
+.floating-note{border-color:rgba(232,116,59,.44)}.floating-note>span{color:#E8743B}
+.ticker{border-top-color:rgba(143,163,199,.16);border-bottom-color:rgba(143,163,199,.16);color:#8FA3C7}.ticker i{color:#E8743B}
+.capability-list{border-top-color:var(--line)}.capability{border-bottom-color:var(--line)}.capability:hover{background:linear-gradient(90deg,rgba(232,116,59,.12),transparent)}
+.cap-icon{border-color:rgba(143,163,199,.46);color:#E8743B}
+.manifesto,.cta{border-top-color:var(--line)}.manifesto-line{background:linear-gradient(#E8743B,transparent)}.cta-glow{background:radial-gradient(ellipse,rgba(232,116,59,.16),transparent 68%)}
+.footer-bottom{border-top-color:rgba(143,163,199,.13)}.footer-bottom b{color:#E8743B}
