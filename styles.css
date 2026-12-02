@@ -39,3 +39,25 @@ body{background:#0A0F1E;color:#F5EFE5}
 /* New NOVIST logo treatment */
 .brand-logo{width:31px;height:27px;object-fit:contain;object-position:center;mix-blend-mode:screen;filter:drop-shadow(0 0 6px rgba(143,163,199,.28));display:block}
 .footer-top .brand-logo{width:34px;height:30px}
+
+
+
+/* Reversed hierarchy: Silver Blue canvas, Navy structure, Copper accent */
+:root{--ink:#0A0F1E;--muted:#263550;--bg:#8FA3C7;--panel:#0A0F1E;--line:rgba(10,15,30,.2);--blue:#E8743B;--electric:#0A0F1E;--pink:#E8743B}
+body{background:#8FA3C7;color:#0A0F1E}
+.site-header{border-bottom-color:rgba(10,15,30,.2)}
+.brand,.brand span,.desktop-nav a,.sign-in,.footer-links a{color:#0A0F1E}
+.desktop-nav a:hover,.sign-in:hover,.footer-links a:hover{color:#E8743B}
+.brand-logo{mix-blend-mode:normal;filter:drop-shadow(0 3px 7px rgba(10,15,30,.22))}
+.hero h1,.section-intro h2,.manifesto p,.cta h2{color:#0A0F1E}
+.hero h1 em,.section-intro h2 em,.manifesto p em,.cta h2 em{color:#0A0F1E}
+.hero-lede,.section-intro>p,.cap-content p{color:#263550}
+.eyebrow,.hero-meta,.ticker,.workspace-heading small,.card-label,.activity-head{color:#263550}
+.status-dot{background:#E8743B;box-shadow:0 0 14px rgba(232,116,59,.8)}
+.text-link{color:#0A0F1E}.text-link span,.sign-in span,.button span,.cap-arrow{color:#E8743B}
+.ticker{background:#8FA3C7;border-top-color:rgba(10,15,30,.2);border-bottom-color:rgba(10,15,30,.2)}
+.capability-list{border-top-color:rgba(10,15,30,.2)}.capability{border-bottom-color:rgba(10,15,30,.2)}.capability:hover{background:linear-gradient(90deg,rgba(10,15,30,.08),transparent)}
+.cap-icon{border-color:rgba(10,15,30,.35);color:#0A0F1E}
+.manifesto,.cta{border-top-color:rgba(10,15,30,.2)}
+.site-footer{border-top-color:rgba(10,15,30,.2);color:#263550}.footer-bottom{border-top-color:rgba(10,15,30,.16)}
+.cta-glow{background:radial-gradient(ellipse,rgba(232,116,59,.22),transparent 68%)}
