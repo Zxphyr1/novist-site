@@ -33,3 +33,9 @@ body{background:#0A0F1E;color:#F5EFE5}
 .cta-glow{background:radial-gradient(ellipse,rgba(232,116,59,.18),transparent 68%)}
 .manifesto-line{background:linear-gradient(#E8743B,transparent)}
 @media(min-width:851px){.hero h1{font-size:clamp(62px,7vw,94px)}}
+
+
+
+/* New NOVIST logo treatment */
+.brand-logo{width:31px;height:27px;object-fit:contain;object-position:center;mix-blend-mode:screen;filter:drop-shadow(0 0 6px rgba(143,163,199,.28));display:block}
+.footer-top .brand-logo{width:34px;height:30px}
