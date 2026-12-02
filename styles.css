@@ -61,3 +61,12 @@ body{background:#8FA3C7;color:#0A0F1E}
 .manifesto,.cta{border-top-color:rgba(10,15,30,.2)}
 .site-footer{border-top-color:rgba(10,15,30,.2);color:#263550}.footer-bottom{border-top-color:rgba(10,15,30,.16)}
 .cta-glow{background:radial-gradient(ellipse,rgba(232,116,59,.22),transparent 68%)}
+
+
+
+/* Navy + Silver Blue gradient canvas */
+html{background:#0A0F1E}
+body{background:linear-gradient(118deg,#0A0F1E 0%,#17243B 38%,#607899 72%,#8FA3C7 100%);background-attachment:fixed}
+.ticker{background:rgba(10,15,30,.18)}
+.site-footer{background:linear-gradient(180deg,transparent,rgba(10,15,30,.16))}
+.hero-art:after{content:'';position:absolute;inset:10% 0 0 8%;background:radial-gradient(circle,rgba(232,116,59,.08),transparent 42%);pointer-events:none;z-index:0}
