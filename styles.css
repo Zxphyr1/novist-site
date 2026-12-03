@@ -42,3 +42,18 @@ body:before{content:'';position:fixed;inset:0;pointer-events:none;opacity:.16;ba
 .ticker{background:rgba(6,16,75,.52);border-top-color:rgba(0,102,255,.3);border-bottom-color:rgba(0,102,255,.3)}.ticker i{color:#E100FF}
 .capability-list{border-top-color:rgba(0,102,255,.3)}.capability{border-bottom-color:rgba(0,102,255,.3)}.capability:hover{background:linear-gradient(90deg,rgba(0,102,255,.18),rgba(225,0,255,.06),transparent)}.cap-icon{border-color:rgba(0,102,255,.5);color:#E100FF}
 .manifesto,.cta{border-top-color:rgba(0,102,255,.3)}.manifesto-line{background:linear-gradient(#E100FF,transparent)}.cta-glow{background:radial-gradient(ellipse,rgba(225,0,255,.25),rgba(0,102,255,.12),transparent 70%)}.site-footer{border-top-color:rgba(0,102,255,.3);background:linear-gradient(180deg,transparent,rgba(6,16,75,.3))}.footer-bottom{border-top-color:rgba(0,102,255,.22)}.footer-bottom b{color:#E100FF}
+
+
+
+/* Copper test variant: replace every Magenta Pink accent */
+:root{--blue:#E8743B;--pink:#E8743B}
+body{background:radial-gradient(circle at 78% 58%,rgba(232,116,59,.24) 0%,transparent 23%),radial-gradient(circle at 18% 15%,rgba(0,102,255,.32) 0%,transparent 28%),linear-gradient(135deg,#06104B 0%,#0A1B78 48%,#102A9B 100%);background-attachment:fixed}
+.desktop-nav a:hover,.sign-in:hover,.footer-links a:hover{color:#E8743B}.status-dot{background:#E8743B;box-shadow:0 0 14px rgba(232,116,59,.9)}
+.button-primary{background:linear-gradient(110deg,#E8743B,#B94F25);box-shadow:0 12px 36px rgba(232,116,59,.28)}.button-primary:hover{background:linear-gradient(110deg,#F08A55,#C85B30);box-shadow:0 17px 44px rgba(232,116,59,.42)}
+.text-link,.text-link span,.sign-in span,.button span,.cap-arrow{color:#E8743B}
+.interface-shell:before{background:linear-gradient(120deg,rgba(0,102,255,.7),transparent 28%,transparent 63%,rgba(232,116,59,.65))}.tiny-logo i:nth-child(2){background:#E8743B}
+.interface-sidebar .side-active{border-color:#E8743B;background:rgba(232,116,59,.2);box-shadow:0 0 14px rgba(232,116,59,.6)}
+.spark,.prompt-arrow{color:#E8743B}.active-card{border-color:rgba(232,116,59,.62);background:linear-gradient(135deg,rgba(116,59,39,.64),rgba(7,19,79,.78))}.activity-head span:last-child{color:#E8743B}
+.map-node{border-color:#E8743B;background:#B94F25;box-shadow:0 0 9px rgba(232,116,59,.9)}.orb-two{background:radial-gradient(circle,rgba(232,116,59,.3),transparent 64%)}.orbit-b{border-color:rgba(232,116,59,.25)}
+.hero-art:before{background:radial-gradient(ellipse at 58% 58%,rgba(232,116,59,.4),rgba(0,102,255,.18) 30%,transparent 68%)}.floating-note{border-color:rgba(232,116,59,.68);box-shadow:0 18px 38px rgba(0,0,0,.5),0 0 24px rgba(232,116,59,.18)}.floating-note>span{color:#E8743B}
+.ticker i{color:#E8743B}.cap-icon{color:#E8743B}.manifesto-line{background:linear-gradient(#E8743B,transparent)}.cta-glow{background:radial-gradient(ellipse,rgba(232,116,59,.25),rgba(0,102,255,.12),transparent 70%)}.footer-bottom b{color:#E8743B}
